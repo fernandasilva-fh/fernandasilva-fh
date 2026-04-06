@@ -2,8 +2,15 @@
 
 **`Desenvolvedora FullStack`**
 
-Me chamo Fernanda Silva, tenho 18 anos . Concluí o ensino médio na Etec fernando Prestes, com o curso técnico em informática para Internet. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Fatec Sorocaba. Sou desenvolverdora Full stack porém apaixonada pelo Frontend e Design
+*:mortar_board: Técnica em Informática para Internet pela Etec Fernando Prestes Sorocaba**  
 
+**:rocket: Cursando Análise e Desenvolvimento de Sistemas (ADS) na Fatec Sorocaba**  
+
+**:jigsaw: Projetos:** Participação no desenvolvimento de sistemas web acadêmicos envolvendo CRUD, integração com banco de dados, validação de formulários e boas práticas de versionamento.
+
+<br clear="left"/>
+
+***
 ---
 
 ### 🤖 Linguagens e Tecnologias
